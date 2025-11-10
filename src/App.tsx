@@ -1,6 +1,10 @@
 import { useState } from "react";
 import ExpenseList from "./Components/ExpenseList";
 import ExpenseFilter from "./Components/ExpenseFilter";
+import ExpenseForm from "./Components/ExpenseForm";
+
+
+export const categories = ['Groceries', 'Utilities', 'Entertainment'];
 
 function App() {
   const [expenses, setExpenses] = useState([
@@ -16,6 +20,9 @@ function App() {
 
   return (
     <div>
+      <div className="mb-5">
+        <ExpenseForm />
+      </div>
       <div className="mb-3">
         <ExpenseFilter onSelectCategory={(category) => setSelectedCategory(category)}/>
       </div>
