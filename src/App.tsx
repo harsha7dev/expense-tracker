@@ -3,9 +3,6 @@ import ExpenseList from "./Components/ExpenseList";
 import ExpenseFilter from "./Components/ExpenseFilter";
 import ExpenseForm from "./Components/ExpenseForm";
 
-
-export const categories = ['Groceries', 'Utilities', 'Entertainment'];
-
 function App() {
   const [expenses, setExpenses] = useState([
     { id: 1, description: 'aaa', amount: 10, category: 'Utilities'},
